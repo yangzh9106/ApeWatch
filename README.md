@@ -48,3 +48,10 @@ ETH: 0xa9e21228349800b1f7ebaC82b41643021269DB0b
 BSC: 0xa9e21228349800b1f7ebaC82b41643021269DB0b 
 
 POLYGON: 0xa9e21228349800b1f7ebaC82b41643021269DB0b
+
+
+## Telegram 财经频道采集脚手架
+
+仓库新增 `telegram_hotspot/`，用于采集 Telegram 财经频道消息并通过 API 输出。
+
+快速开始请查看：`telegram_hotspot/README.md`。
